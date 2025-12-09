@@ -31,3 +31,11 @@ secrets.toml
 dist/
 build/
 *.egg-info/
+
+# Output files (ignore generated content, but keep directory structure)
+output/narratives/*.md
+output/state/*.json
+!output/**/.gitkeep
+# Legacy root-level output files
+narrative_*.md
+state_review_*.json
