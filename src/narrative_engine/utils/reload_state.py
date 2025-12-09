@@ -37,9 +37,6 @@ def reload_state():
         print(f"No state files found in {state_dir} or {legacy_dir}")
         return None
     
-    if not files:
-        print("No state files found")
-        return None
 
     latest_file_path = max(files)
     print(f"Loading state from: {latest_file_path}")
